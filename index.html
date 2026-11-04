@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHORTS OUTPUT • AI Media & 3D Simulation Studio | Shabbir Ahmed</title>
+  <meta name="description" content="Official viral 9:16 Shorts engine and 3D physics simulation studio by Shabbir Ahmed (AI Toolkit Pro). Producing forensic 3D animations, STEM educational content, and generative AI media pipelines.">
+  <meta name="keywords" content="YouTube Shorts, 3D simulation shorts, forensic physics animation, AI video production, Shabbir Ahmed, AI Toolkit Pro, WhatHappensNext 3D, WonderWhys Kids">
+  <meta name="author" content="Shabbir Ahmed">
+  <link rel="canonical" href="https://shorts-output.vercel.app/">
+
+  <!-- Google AdSense Verification & Auto Ads -->
+  <meta name="google-adsense-account" content="ca-pub-4611140073860733">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4611140073860733" crossorigin="anonymous"></script>
+
+  <!-- Open Graph / LinkedIn Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shorts-output.vercel.app/">
+  <meta property="og:title" content="SHORTS OUTPUT • AI Media & 3D Simulation Studio">
+  <meta property="og:description" content="Viral 9:16 Shorts engine & 3D physics simulation studio by Shabbir Ahmed. Powered by AI Toolkit Pro.">
+  <meta property="og:image" content="https://shorts-output.vercel.app/assets/images/sinking_car_shorts_thumbnail_9x16.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SHORTS OUTPUT • AI Media & 3D Simulation Studio">
+  <meta name="twitter:description" content="Viral 9:16 Shorts engine & 3D physics simulation studio by Shabbir Ahmed. Powered by AI Toolkit Pro.">
+  <meta name="twitter:image" content="https://shorts-output.vercel.app/assets/images/sinking_car_shorts_thumbnail_9x16.jpg">
+
+  <!-- Google Fonts: Fraunces & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Referrer Policy for YouTube Embed Verification -->
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <!-- Three.js 3D WebGL Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <!-- Razorpay Checkout SDK -->
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header>
+    <div class="container nav-bar">
+      <a href="#hero" class="brand">
+        <img src="assets/images/shabbir_hero.jpg" alt="Shabbir Ahmed">
+        <div class="brand-text">SHORTS OUTPUT <span>• By Shabbir Ahmed</span></div>
+      </a>
+      <nav class="nav-links">
+        <a href="#gallery" class="active">Shorts Gallery</a>
+        <a href="#simulator">3D Simulator</a>
+        <a href="#script-lab" style="color: var(--accent-orange); font-weight: 700;">✨ Claude Script Lab</a>
+        <a href="motion-graphic-50s.html" target="_blank" style="color: #df5e12; font-weight: 700;">🎬 50s Motion Video (Hindi) ↗</a>
+        <a href="#gigs">Studio Gigs</a>
+        <a href="#about">About Shabbir</a>
+        <a href="https://ai-toolkit-pro-eta.vercel.app/" target="_blank" rel="noopener" style="color: var(--accent-teal); font-weight: 700;">⚡ Main Platform ↗</a>
+      </nav>
+      <div style="display: flex; gap: 10px; align-items: center;">
+        <a href="#gigs" class="btn-outline" style="padding: 8px 16px; font-size: 0.85rem;">💼 Book Gig</a>
+        <a href="https://wa.me/916900077102?text=Hi%20Shabbir,%20I%20love%20your%20Shorts%20Output%20studio.%20Let's%20create%20a%20viral%20video!" target="_blank" rel="noopener" class="btn-cta" style="padding: 8px 16px; font-size: 0.85rem;">WhatsApp Studio ➤</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-wrapper">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="badge-pill">🔴 LIVE 3D & AI SHORTS LAB • 3 CHANNELS</div>
+          <h1>Transforming Complex Physics & Tech Into <span>Viral 9:16 Shorts.</span></h1>
+          <p>
+            From high-pressure forensic fluid simulations to source-grounded AI audio breakdowns. Directed, scripted, and engineered by <strong>Shabbir Ahmed</strong> from Guwahati, Assam.
+          </p>
+          <div class="hero-actions">
+            <a href="#gallery" class="btn-cta">Explore Shorts Gallery ↓</a>
+            <a href="motion-graphic-50s.html" target="_blank" class="btn-cta" style="background: linear-gradient(135deg, #df5e12, #c2410c); box-shadow: 0 4px 15px rgba(223, 94, 18, 0.35);">🎬 Watch 50s Motion Video (Hindi) ↗</a>
+            <a href="https://ai-toolkit-pro-eta.vercel.app/" target="_blank" rel="noopener" class="btn-outline">⚡ Main AI Toolkit Platform ↗</a>
+          </div>
+        </div>
+
+        <div class="canvas-3d-box">
+          <div id="hero-canvas-container" style="width: 100%; height: 100%;"></div>
+          <div class="canvas-overlay-tag">
+            <span><strong>Interactive 3D Mesh</strong> • Three.js WebGL</span>
+            <span>Move cursor to ripple</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Key Performance Metrics Bar -->
+      <div class="stats-banner">
+        <div class="stat-item">
+          <div class="stat-number">3</div>
+          <div class="stat-label">Active Media Channels</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">100%</div>
+          <div class="stat-label">3D & AI Automated Pipeline</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">94+</div>
+          <div class="stat-label">Average Hook Score / 100</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">5+ Yrs</div>
+          <div class="stat-label">Engineering & Tech Directing</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Top AdSense Leaderboard Slot -->
+    <div class="ad-slot-wrapper">
+      <div class="ad-label">ADVERTISEMENT • GOOGLE ADSENSE</div>
+      <div class="ad-banner-box">
+        <ins class="adsbygoogle"
+             style="display:block; width:100%; min-height:90px;"
+             data-ad-client="ca-pub-4611140073860733"
+             data-ad-slot="9842103576"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>
+             (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+        <div style="font-weight: 700; color: #475569; margin-bottom: 4px;">Google AdSense Header Unit (728x90 / Responsive)</div>
+        <div style="font-size: 0.8rem; color: var(--text-muted);">High-CPM Enterprise Tech, Cloud, AI & Automation Software Unit • Client: ca-pub-4611140073860733</div>
+      </div>
+    </div>
+
+    <!-- SECTION: 9:16 VIRAL SHORTS GALLERY -->
+    <section id="gallery" style="margin: 4.5rem 0;">
+      <div class="section-header">
+        <div>
+          <h2>Featured 9:16 Shorts Gallery</h2>
+          <p>Click any short to inspect the 3-second hook formula, spoken audio beats, and copyable prompt codes.</p>
+        </div>
+        <div class="filter-pills">
+          <button class="filter-btn active" data-filter="all">All Channels (4)</button>
+          <button class="filter-btn" data-filter="whathappensnext">WhatHappensNext 3D</button>
+          <button class="filter-btn" data-filter="aitoolkit">AI Tech Guides</button>
+          <button class="filter-btn" data-filter="wonderwhys">WonderWhys Kids</button>
+        </div>
+      </div>
+
+      <div class="shorts-grid">
+        
+        <!-- CARD 1: Sinking Car -->
+        <div class="short-card" data-category="whathappensnext">
+          <div class="phone-mockup-top">
+            <img src="assets/images/sinking_car_shorts_thumbnail_9x16.jpg" alt="Sinking Car Physics Short">
+            <div class="short-tag-floating">Forensic 3D Physics</div>
+            <div class="short-views-floating">🔥 4.8M Viral Pace</div>
+            <div class="play-button-overlay open-modal-btn" data-short-id="sinking-car">▶</div>
+          </div>
+          <div class="short-card-body">
+            <div class="short-channel">WhatHappensNext 3D</div>
+            <h4>What Happens If Your Car Sinks?</h4>
+            <p>Hydrostatic water pressure traps passengers unless this exact physical equilibrium moment is reached.</p>
+            <div class="retention-meter">
+              <span>Hook Score</span>
+              <span class="val">94 / 100</span>
+            </div>
+            <div class="short-card-actions">
+              <button class="btn-cta open-modal-btn" data-short-id="sinking-car" style="flex: 1; padding: 8px 12px; font-size: 0.85rem; justify-content: center;">Inspect Breakdown</button>
+              <a href="https://www.youtube.com/@WhatHappensNext-3D" target="_blank" rel="noopener" class="btn-outline" style="padding: 8px 12px; font-size: 0.85rem;">YouTube ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 2: NotebookLM 2.0 -->
+        <div class="short-card" data-category="aitoolkit">
+          <div class="phone-mockup-top">
+            <img src="assets/images/notebooklm_shorts_thumbnail_9x16.jpg" alt="NotebookLM 2.0 Short">
+            <div class="short-tag-floating">Generative AI Audio</div>
+            <div class="short-views-floating">⚡ High Tech CPM</div>
+            <div class="play-button-overlay open-modal-btn" data-short-id="notebooklm">▶</div>
+          </div>
+          <div class="short-card-body">
+            <div class="short-channel">AI Toolkit Pro</div>
+            <h4>NotebookLM 2.0: 1,000 PDFs into Podcast</h4>
+            <p>How Google's source-grounded model turns 50 complex PDFs into a natural 2-person audio banter in 90s.</p>
+            <div class="retention-meter">
+              <span>Hook Score</span>
+              <span class="val">91 / 100</span>
+            </div>
+            <div class="short-card-actions">
+              <button class="btn-cta open-modal-btn" data-short-id="notebooklm" style="flex: 1; padding: 8px 12px; font-size: 0.85rem; justify-content: center;">Inspect Breakdown</button>
+              <a href="https://www.youtube.com/@aitoolkitpro-o5k" target="_blank" rel="noopener" class="btn-outline" style="padding: 8px 12px; font-size: 0.85rem;">YouTube ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 3: WonderWhys Stars -->
+        <div class="short-card" data-category="wonderwhys">
+          <div class="phone-mockup-top">
+            <img src="assets/images/wonderwhys_thumb.jpg" alt="Why Do Stars Twinkle Short">
+            <div class="short-tag-floating">Kids STEM 3D</div>
+            <div class="short-views-floating">🌟 High Watch-Time</div>
+            <div class="play-button-overlay open-modal-btn" data-short-id="wonderwhys-stars">▶</div>
+          </div>
+          <div class="short-card-body">
+            <div class="short-channel">WonderWhys Kids</div>
+            <h4>Why Do Stars Twinkle at Night?</h4>
+            <p>In vacuum, starlight is a laser beam. Earth's turbulent atmosphere bends it like a prismatic zig-zag.</p>
+            <div class="retention-meter">
+              <span>Hook Score</span>
+              <span class="val">96 / 100</span>
+            </div>
+            <div class="short-card-actions">
+              <button class="btn-cta open-modal-btn" data-short-id="wonderwhys-stars" style="flex: 1; padding: 8px 12px; font-size: 0.85rem; justify-content: center;">Inspect Breakdown</button>
+              <a href="https://www.youtube.com/@wonderwhyskids" target="_blank" rel="noopener" class="btn-outline" style="padding: 8px 12px; font-size: 0.85rem;">YouTube ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 4: Mariana Trench Implosion -->
+        <div class="short-card" data-category="whathappensnext">
+          <div class="phone-mockup-top">
+            <img src="assets/images/sinking_car_thumb.jpg" alt="Mariana Trench Implosion">
+            <div class="short-tag-floating">Extreme Pressure</div>
+            <div class="short-views-floating">💀 20ms Collapse</div>
+            <div class="play-button-overlay open-modal-btn" data-short-id="mariana-trench">▶</div>
+          </div>
+          <div class="short-card-body">
+            <div class="short-channel">WhatHappensNext 3D</div>
+            <h4>Titan Submersible 36,000ft Implosion</h4>
+            <p>Why human nerves cannot register pain at 6,000 PSI before adiabatic compression ignites air to sun-level heat.</p>
+            <div class="retention-meter">
+              <span>Hook Score</span>
+              <span class="val">98 / 100</span>
+            </div>
+            <div class="short-card-actions">
+              <button class="btn-cta open-modal-btn" data-short-id="mariana-trench" style="flex: 1; padding: 8px 12px; font-size: 0.85rem; justify-content: center;">Inspect Breakdown</button>
+              <a href="https://www.youtube.com/@WhatHappensNext-3D" target="_blank" rel="noopener" class="btn-outline" style="padding: 8px 12px; font-size: 0.85rem;">YouTube ↗</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION: INTERACTIVE 3D SIMULATION SANDBOX -->
+    <section id="simulator" class="sandbox-wrapper">
+      <div class="sandbox-grid">
+        <div>
+          <div class="badge-pill">WEBGL THREE.JS ENGINE</div>
+          <h2>Interactive 3D Fluid & Pressure Sandbox</h2>
+          <p>
+            We build custom scientific physics animations that keep viewers glued through the first 15 seconds. Use the real-time controls below to modulate simulation frequency and wireframe geometry directly in your browser.
+          </p>
+          <div style="height: 320px; background: #fff; border-radius: 16px; border: 1px solid var(--border-color); overflow: hidden; position: relative;">
+            <div id="sandbox-canvas-container" style="width: 100%; height: 100%;"></div>
+          </div>
+        </div>
+
+        <div class="control-panel">
+          <h4 style="margin-bottom: 1.25rem;">Simulation Parameters</h4>
+          
+          <div class="control-group">
+            <label>Fluid Velocity <span id="val-speed">1.0x</span></label>
+            <input type="range" id="slider-speed" min="0.2" max="3.0" step="0.1" value="1.0">
+          </div>
+
+          <div class="control-group">
+            <label>Wave Pressure Amplitude <span id="val-waves">0.25m</span></label>
+            <input type="range" id="slider-waves" min="0.05" max="0.6" step="0.05" value="0.25">
+          </div>
+
+          <div class="control-group">
+            <label>Shader Preset</label>
+            <select id="select-sim-color" style="width: 100%; padding: 8px; border-radius: 8px; border: 1px solid var(--border-color); background: var(--bg-surface); font-family: var(--font-sans);">
+              <option value="terracotta">Terracotta Orange (Signature)</option>
+              <option value="cobalt">Cobalt Deep Sea (Titan 3D)</option>
+              <option value="emerald">Emerald Caustic (Fluid Physics)</option>
+              <option value="obsidian">Obsidian Dark (Chernobyl 3D)</option>
+            </select>
+          </div>
+
+          <div class="control-group" style="display: flex; align-items: center; gap: 10px; margin-top: 1rem;">
+            <input type="checkbox" id="check-wireframe" checked style="width: 18px; height: 18px; accent-color: var(--accent-orange);">
+            <label for="check-wireframe" style="margin: 0; cursor: pointer;">Wireframe Topology</label>
+          </div>
+
+          <div style="margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--border-light); font-size: 0.82rem; color: var(--text-muted);">
+            Engine: Three.js r128 • 45x45 Dynamic Vertex Buffer
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: ANTHROPIC CLAUDE 3.5 & OPUS VIRAL SHORTS SCRIPT LAB -->
+    <section id="script-lab" style="margin: 5rem 0;">
+      <div class="section-header">
+        <div>
+          <div class="badge-pill" style="margin-bottom: 0.5rem;">POWERED BY ANTHROPIC CLAUDE & CODECRAFT API</div>
+          <h2>Viral 9:16 Shorts Script & Hook Lab</h2>
+          <p>Generate tested 3-second visual hooks, scene-by-scene 3D animation prompts, and retention pacing using Anthropic models.</p>
+        </div>
+        <div style="display: flex; gap: 8px; align-items: center;">
+          <span class="badge-pill" style="background: #ecfdf5; color: #065f46; border-color: #a7f3d0; display: inline-flex; align-items: center; gap: 6px;">
+            <span style="width: 8px; height: 8px; background: #10b981; border-radius: 50%; display: inline-block;"></span>
+            Claude Opus 5 Live • 100% Free
+          </span>
+        </div>
+      </div>
+
+      <div style="background: var(--bg-surface); border: 1px solid var(--border-color); border-radius: 20px; box-shadow: var(--shadow-sm); overflow: hidden;">
+        <!-- Control Strip -->
+        <div style="background: var(--bg-surface-alt); padding: 1rem 1.5rem; border-bottom: 1px solid var(--border-color); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <label style="font-size: 0.85rem; font-weight: 700; color: var(--text-primary);">Anthropic Model:</label>
+            <select id="shorts-claude-model" style="padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-color); background: #ffffff; font-size: 0.88rem; font-weight: 600; color: var(--text-primary); cursor: pointer;">
+              <option value="claude-opus-5" selected>🧠 Claude Opus 5 (1M Context • Advanced Reasoning)</option>
+              <option value="claude-sonnet-5">⚡ Claude Sonnet 5 (Fast Viral Scripts & Prompts)</option>
+              <option value="claude-mythos-preview">🔬 Claude Mythos Preview (High-Concept Synthesis)</option>
+            </select>
+          </div>
+          <div style="display: flex; gap: 8px; font-size: 0.8rem; color: var(--text-muted);">
+            <span>Endpoint: <code>codecraftapi.com/v1</code></span>
+          </div>
+        </div>
+
+        <!-- Presets -->
+        <div style="padding: 0.85rem 1.5rem; background: #fdfdfd; border-bottom: 1px solid var(--border-light); display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+          <span style="font-size: 0.8rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase;">Viral Templates:</span>
+          <div style="display: flex; gap: 8px; flex-wrap: wrap;" id="shorts-preset-container">
+            <button class="filter-btn active shorts-preset-pill" data-preset="submarine">🌊 20ms Deep Sea Implosion</button>
+            <button class="filter-btn shorts-preset-pill" data-preset="sinking-car">🚗 Sinking Car Hydrostatic Escape</button>
+            <button class="filter-btn shorts-preset-pill" data-preset="stars">✨ Atmospheric Starlight Refraction</button>
+            <button class="filter-btn shorts-preset-pill" data-preset="notebooklm">🎙️ NotebookLM 1,000-PDF Audio Banter</button>
+          </div>
+        </div>
+
+        <!-- Script Workspace -->
+        <div style="display: grid; grid-template-columns: 1fr 1fr; min-height: 440px;" class="script-workspace-grid">
+          <!-- Input -->
+          <div style="padding: 1.5rem; border-right: 1px solid var(--border-color); display: flex; flex-direction: column;">
+            <label style="font-size: 0.85rem; font-weight: 700; color: var(--text-primary); margin-bottom: 8px;">Short Topic or Scenario Idea</label>
+            <textarea id="shorts-prompt-input" rows="5" style="width: 100%; flex-grow: 1; min-height: 200px; padding: 14px; border-radius: 12px; border: 1px solid var(--border-color); background: var(--bg-surface-alt); font-family: var(--font-sans); font-size: 0.95rem; line-height: 1.6; resize: vertical; outline: none;" placeholder="Describe the physical disaster, science phenomenon, or tech breakthrough..."></textarea>
+            
+            <div style="margin-top: 1.25rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Format: 60-second 9:16 Short + Hook Matrix</span>
+              <button id="btn-generate-shorts-script" class="btn-cta" style="padding: 10px 22px; font-size: 0.95rem; display: inline-flex; align-items: center; gap: 8px;">
+                <span id="shorts-btn-text">Generate with Claude</span>
+                <span id="shorts-btn-spinner" style="display: none; width: 14px; height: 14px; border: 2px solid #ffffff; border-top-color: transparent; border-radius: 50%; animation: spin 0.8s linear infinite;"></span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Output -->
+          <div style="display: flex; flex-direction: column; background: #ffffff;">
+            <div style="padding: 1rem 1.5rem; border-bottom: 1px solid var(--border-color); background: #fdfdfd; display: flex; justify-content: space-between; align-items: center;">
+              <span style="font-weight: 700; font-size: 0.9rem; color: var(--text-primary);">Claude Script & 3D Visual Cues</span>
+              <div style="display: flex; gap: 8px;">
+                <button id="btn-copy-shorts-output" class="btn-outline" style="padding: 4px 10px; font-size: 0.75rem;">📋 Copy</button>
+                <a href="https://wa.me/916900077102?text=Hi%20Shabbir,%20let's%20produce%20this%203D%20Short%20together!" target="_blank" rel="noopener" class="btn-cta" style="padding: 4px 12px; font-size: 0.75rem; background: #25d366; border-color: #25d366; color: #fff;">💬 Produce with Shabbir</a>
+              </div>
+            </div>
+
+            <div id="shorts-output-display" style="padding: 1.5rem; flex-grow: 1; overflow-y: auto; max-height: 480px; font-size: 0.92rem; line-height: 1.7; color: var(--text-primary);">
+              <div style="height: 100%; min-height: 260px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; color: var(--text-muted);">
+                <div style="font-size: 2rem; margin-bottom: 0.5rem;">🎬</div>
+                <div style="font-weight: 700; color: var(--text-primary);">Select a viral template or enter your topic</div>
+                <div style="font-size: 0.85rem; max-width: 400px; margin-top: 4px;">Claude will construct 3 hook variations, retention drops protection, and 3D Veo simulation prompts.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mid-Page In-Content AdSense Slot -->
+    <div class="ad-slot-wrapper">
+      <div class="ad-label">ADVERTISEMENT • SPONSORED AI CREATOR TOOLS</div>
+      <div class="ad-banner-box">
+        <ins class="adsbygoogle"
+             style="display:block; width:100%; min-height:90px;"
+             data-ad-client="ca-pub-4611140073860733"
+             data-ad-slot="5481920367"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>
+             (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+        <div style="font-weight: 700; color: #475569; margin-bottom: 4px;">Google AdSense In-Article Responsive Banner</div>
+        <div style="font-size: 0.8rem; color: var(--text-muted);">Contextual Developer Tools & Enterprise Cloud Ad Unit • Client: ca-pub-4611140073860733</div>
+      </div>
+    </div>
+
+    <!-- SECTION: CREATOR PROFILE & FREELANCE GIGS -->
+    <section id="gigs" style="margin: 5rem 0;">
+      <div style="display: grid; grid-template-columns: 320px 1fr; gap: 3rem; background: var(--bg-surface); border: 1px solid var(--border-color); border-radius: 20px; padding: 2.5rem; box-shadow: var(--shadow-sm); align-items: center; margin-bottom: 3.5rem;">
+        <div style="text-align: center;">
+          <img src="assets/images/shabbir_about.jpg" alt="Shabbir Ahmed" style="width: 220px; height: 220px; border-radius: 20px; object-fit: cover; border: 3px solid var(--accent-orange); box-shadow: var(--shadow-md);">
+          <div style="margin-top: 1rem;">
+            <div style="font-weight: 700; font-size: 1.25rem;">Shabbir Ahmed</div>
+            <div style="color: var(--accent-orange); font-size: 0.85rem; font-weight: 600;">Media Architect & AV Engineer</div>
+            <div style="color: var(--text-muted); font-size: 0.8rem; margin-top: 4px;">Guwahati, Assam — India</div>
+          </div>
+        </div>
+
+        <div>
+          <div class="badge-pill">FOUNDER & LEAD PRODUCER</div>
+          <h3>Professional 3D Simulations & High-Retention Shorts Gigs</h3>
+          <p>
+            Civil Engineering Graduate (2019) with 5+ years of verified on-site experience delivering mission-critical AV/IT infrastructure and digital automation pipelines. Founder of <strong>AI Toolkit Pro</strong>, <strong>WhatHappensNext 3D</strong>, and <strong>WonderWhys Kids</strong>.
+          </p>
+          <div style="display: flex; gap: 1.5rem; flex-wrap: wrap; margin-top: 1.25rem; font-size: 0.85rem; color: var(--text-muted);">
+            <div>🏢 <strong>UDYAM:</strong> UDYAM-AS-03-XXXXXXX</div>
+            <div>📜 <strong>GSTIN:</strong> 18XXXXX1234X1ZX</div>
+            <div>📍 <strong>HQ:</strong> Guwahati, Assam</div>
+            <div>⚡ <strong>Payment:</strong> Razorpay Verified Merchant</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-header">
+        <div>
+          <h2>Book Studio Turnkey Gigs</h2>
+          <p>Instant online checkout with Razorpay or direct WhatsApp booking with Shabbir Ahmed.</p>
+        </div>
+      </div>
+
+      <div class="gigs-grid">
+        
+        <!-- GIG 1 -->
+        <div class="gig-card">
+          <span style="font-size: 0.8rem; font-weight: 700; color: var(--accent-orange); text-transform: uppercase;">ENTRY GIG</span>
+          <h4 style="margin-top: 6px;">Viral 3D Short Production (1 Short)</h4>
+          <p>End-to-end 3D forensic simulation or scientific animation with 4K render and sound design.</p>
+          <div class="gig-price">₹4,999 <span>/ ~$60 USD</span></div>
+          <ul class="gig-features">
+            <li>Tested 3-second viral hook scoring</li>
+            <li>Custom 3D Blender / Unreal physics assets</li>
+            <li>Voiceover sync & dynamic kinetic captions</li>
+            <li>48-Hour delivery turnaround</li>
+          </ul>
+          <button class="btn-cta" onclick="bookShortsGig('Viral 3D Short Production (1 Short)', 4999)">Book with Razorpay ➤</button>
+        </div>
+
+        <!-- GIG 2 (FEATURED) -->
+        <div class="gig-card featured">
+          <span style="font-size: 0.8rem; font-weight: 700; color: var(--accent-orange); text-transform: uppercase;">GROWTH ENGINE</span>
+          <h4 style="margin-top: 6px;">Complete 5-Shorts Viral Growth Engine</h4>
+          <p>5 full-production 9:16 Shorts designed to blow up algorithmic reach across YouTube & Meta.</p>
+          <div class="gig-price">₹19,999 <span>/ ~$240 USD</span></div>
+          <ul class="gig-features">
+            <li>5 Complete 3D Physics / Tech Shorts</li>
+            <li>SEO metadata, titles & high-CTR packaging</li>
+            <li>Dual-platform export (YouTube Shorts + FB Reels)</li>
+            <li>Includes raw project assets & prompt files</li>
+          </ul>
+          <button class="btn-cta" onclick="bookShortsGig('Complete 5-Shorts Viral Growth Engine', 19999)">Book with Razorpay ➤</button>
+        </div>
+
+        <!-- GIG 3 -->
+        <div class="gig-card">
+          <span style="font-size: 0.8rem; font-weight: 700; color: var(--accent-orange); text-transform: uppercase;">SCRIPT & RETENTION</span>
+          <h4 style="margin-top: 6px;">Retention Script & Audio Package</h4>
+          <p>Turn any complex topic into an addictive spoken script with studio AI narration.</p>
+          <div class="gig-price">₹2,499 <span>/ ~$30 USD</span></div>
+          <ul class="gig-features">
+            <li>Scored against 21 proven hook formulas</li>
+            <li>Spoken narration beats timed to milliseconds</li>
+            <li>Mastered studio AI voiceover track</li>
+            <li>24-Hour delivery turnaround</li>
+          </ul>
+          <button class="btn-cta" onclick="bookShortsGig('Retention Script & Audio Package', 2499)">Book with Razorpay ➤</button>
+        </div>
+
+        <!-- GIG 4 -->
+        <div class="gig-card">
+          <span style="font-size: 0.8rem; font-weight: 700; color: var(--accent-orange); text-transform: uppercase;">CHANNEL AUDIT</span>
+          <h4 style="margin-top: 6px;">Channel Packaging & Thumbnails</h4>
+          <p>Complete overhaul of your YouTube channel's banners, thumbnails, and viral titles.</p>
+          <div class="gig-price">₹3,999 <span>/ ~$48 USD</span></div>
+          <ul class="gig-features">
+            <li>3 High-CTR 3D Thumbnails (1920x1080)</li>
+            <li>3 Vertical 9:16 Shorts Cover Art</li>
+            <li>Full channel retention & packaging audit</li>
+            <li>Direct 1-on-1 WhatsApp review call</li>
+          </ul>
+          <button class="btn-cta" onclick="bookShortsGig('Channel Packaging & Thumbnails', 3999)">Book with Razorpay ➤</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION: FREE DOWNLOADS & PROMPT VAULT -->
+    <section style="background: var(--bg-surface); border: 1px solid var(--border-color); border-radius: 24px; padding: 3rem; margin: 4rem 0; box-shadow: var(--shadow-sm);">
+      <div style="display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 3rem; align-items: center;">
+        <div>
+          <div class="badge-pill">FREE CREATOR RESOURCE</div>
+          <h2>The 2026 Viral Shorts Prompt Vault</h2>
+          <p>
+            Copy the exact prompt templates Shabbir Ahmed uses to generate photorealistic 3D forensic cutaways, cosmic physics simulations, and high-CPM tech tutorials.
+          </p>
+
+          <div class="prompt-box">
+            <button class="copy-badge copy-prompt-btn" data-target="sample-prompt">Copy Prompt</button>
+            <code id="sample-prompt">/imagine prompt: Forensic 3D scientific cross-section animation of deep ocean pressure collapse, glowing stress vector heatmaps, caustic underwater light rays, 8k render, octane render style --ar 9:16 --v 6.1</code>
+          </div>
+
+          <div style="margin-top: 1.5rem; display: flex; gap: 12px; align-items: center;">
+            <a href="https://wa.me/916900077102?text=Hi%20Shabbir,%20please%20send%20me%20the%20complete%20Viral%20Shorts%20Prompt%20Vault%20PDF!" target="_blank" rel="noopener" class="btn-cta">Request Full 50-Prompt Vault on WhatsApp ➤</a>
+          </div>
+        </div>
+
+        <div style="text-align: center; background: var(--bg-sand); padding: 2rem; border-radius: 18px; border: 1px solid var(--border-color);">
+          <div style="font-size: 3rem; margin-bottom: 0.5rem;">📁</div>
+          <h4 style="margin-bottom: 6px;">50+ Production Ready Prompts</h4>
+          <p style="font-size: 0.85rem; margin-bottom: 1.25rem;">Includes Midjourney, Leonardo, Blender physics, and NotebookLM automation codes.</p>
+          <div style="font-size: 0.8rem; font-weight: 700; color: #16a34a;">100% Free • No Subscription Required</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- VIDEO PREVIEW MODAL -->
+  <div id="video-modal" class="video-modal-backdrop">
+    <div class="video-modal-content">
+      <button id="modal-close-btn" class="modal-close-btn">✕</button>
+
+      <!-- Left Column: 9:16 Phone Preview with Live Embedded YouTube Player -->
+      <div style="background: #000; display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative; min-height: 520px; border-radius: 14px 0 0 14px; overflow: hidden;">
+        <iframe id="modal-video-iframe" 
+                src="" 
+                title="YouTube Short Video"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                allowfullscreen
+                style="width: 100%; height: 100%; min-height: 540px; border: 0; display: block;">
+        </iframe>
+        <div style="position: absolute; bottom: 12px; left: 12px; right: 12px; background: rgba(0,0,0,0.85); backdrop-filter: blur(8px); padding: 8px 12px; border-radius: 8px; color: #fff; font-size: 0.75rem; display: flex; justify-content: space-between; align-items: center; pointer-events: none;">
+          <span style="font-weight: 700; color: var(--accent-orange);">🔴 YOUTUBE SHORTS 9:16</span>
+          <span id="modal-retention">94% Hook Score • 82% 3-Sec Retention</span>
+        </div>
+      </div>
+
+      <!-- Right Column: Hook, Narration, Prompt Code -->
+      <div style="padding: 2.5rem; display: flex; flex-direction: column; overflow-y: auto;">
+        <div id="modal-channel" style="color: var(--accent-orange); font-size: 0.8rem; font-weight: 700; text-transform: uppercase;">WhatHappensNext 3D</div>
+        <h3 id="modal-title" style="margin: 6px 0 1rem; font-size: 1.4rem;">What Happens If Your Car Sinks?</h3>
+        
+        <div style="margin-bottom: 1.25rem;">
+          <div style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: var(--text-muted); margin-bottom: 4px;">⚡ The 3-Second Viral Hook:</div>
+          <blockquote id="modal-hook" style="background: var(--bg-sand); padding: 12px 16px; border-left: 3px solid var(--accent-orange); border-radius: 8px; font-style: italic; font-size: 0.95rem; color: var(--text-main);">
+            "Whatever you do, DO NOT push the door."
+          </blockquote>
+        </div>
+
+        <div style="margin-bottom: 1.25rem;">
+          <div style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: var(--text-muted); margin-bottom: 4px;">🎙️ Retention Narration Beat:</div>
+          <p id="modal-narration" style="font-size: 0.9rem; line-height: 1.5; color: var(--text-muted);">
+            When your car hits water, electrical systems fail in 180 seconds...
+          </p>
+        </div>
+
+        <div style="margin-bottom: 1.5rem;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
+            <span style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: var(--text-muted);">🎨 Prompt & Code Template:</span>
+            <button class="copy-prompt-btn" data-target="modal-prompt" style="background: transparent; border: 1px solid var(--border-color); padding: 2px 8px; border-radius: 4px; font-size: 0.75rem; cursor: pointer;">Copy Code</button>
+          </div>
+          <div class="prompt-box" style="margin: 0; font-size: 0.8rem; max-height: 140px;">
+            <code id="modal-prompt">/imagine prompt: Forensic 3D scientific cross-section...</code>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 10px; margin-top: auto;">
+          <button class="btn-cta" onclick="bookShortsGig('Custom 3D Short like this one', 4999)" style="flex: 1; justify-content: center; font-size: 0.85rem;">Order Short Like This ➤</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="font-family: var(--font-serif); font-size: 1.5rem; font-weight: 700; color: #fff; margin-bottom: 10px;">
+            SHORTS OUTPUT <span>• Media Studio</span>
+          </div>
+          <p style="font-size: 0.9rem; color: #94a3b8; max-width: 320px; margin-bottom: 1.5rem;">
+            The viral 9:16 Shorts engine and 3D simulation production pipeline powered by Shabbir Ahmed & AI Toolkit Pro.
+          </p>
+          <div style="font-size: 0.85rem; color: #94a3b8;">
+            Guwahati, Assam — India<br>
+            Direct WhatsApp: <a href="https://wa.me/916900077102" style="color: var(--accent-orange);">+91 69000 77102</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 style="color: #fff; font-size: 1rem; margin-bottom: 1.25rem;">Ecosystem Hubs</h4>
+          <ul style="list-style: none; font-size: 0.9rem; line-height: 2;">
+            <li><a href="https://ai-toolkit-pro-eta.vercel.app/" target="_blank" rel="noopener">⚡ AI Toolkit Pro Platform ↗</a></li>
+            <li><a href="https://bishal-portfolio-three.vercel.app/" target="_blank" rel="noopener">💼 Shabbir's Portfolio ↗</a></li>
+            <li><a href="https://ai-toolkit-pro-eta.vercel.app/notebooklm-guide.html" target="_blank" rel="noopener">📘 NotebookLM Guide ↗</a></li>
+            <li><a href="https://ai-toolkit-pro-eta.vercel.app/free-ai-tools-2026.html" target="_blank" rel="noopener">🛠️ Free AI Tools 2026 ↗</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 style="color: #fff; font-size: 1rem; margin-bottom: 1.25rem;">YouTube Channels</h4>
+          <ul style="list-style: none; font-size: 0.9rem; line-height: 2;">
+            <li><a href="https://www.youtube.com/@WhatHappensNext-3D" target="_blank" rel="noopener">WhatHappensNext 3D ↗</a></li>
+            <li><a href="https://www.youtube.com/@wonderwhyskids" target="_blank" rel="noopener">WonderWhys Kids ↗</a></li>
+            <li><a href="https://www.youtube.com/@aitoolkitpro-o5k" target="_blank" rel="noopener">AI Toolkit Pro ↗</a></li>
+            <li><a href="https://www.instagram.com/aitoolkitpro2026/" target="_blank" rel="noopener">Instagram Studio ↗</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 style="color: #fff; font-size: 1rem; margin-bottom: 1.25rem;">Compliance & Trust</h4>
+          <p style="font-size: 0.85rem; color: #94a3b8; line-height: 1.6; margin-bottom: 1rem;">
+            UDYAM Registered Enterprise (UDYAM-AS-03-XXXXXXX). GSTIN Registered. Razorpay Verified Merchant. Google AdSense Authorized Publisher (ca-pub-4611140073860733).
+          </p>
+          <a href="https://ai-toolkit-pro-eta.vercel.app/privacy-policy.html" target="_blank" rel="noopener" style="font-size: 0.8rem; color: #94a3b8; text-decoration: underline;">Privacy Policy & DART Disclosures</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 Shabbir Ahmed (SHORTS OUTPUT / AI Toolkit Pro). All rights reserved.</div>
+        <div>Ad Disclosure: This property participates in Google AdSense and affiliate programs.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
