@@ -1,3 +1,5 @@
+<img src=".github/cover.png" alt="cover" width="100%" />
+
 # Shorts Output — AI video & YouTube Shorts studio
 
 Showcase site for my YouTube Shorts work: 3D physics and science explainers made with AI video, voiceover and motion graphics.
