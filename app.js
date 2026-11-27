@@ -383,7 +383,7 @@ function fallbackWhatsApp(serviceTitle, priceINR) {
    6. ANTHROPIC CLAUDE 3.5 & OPUS VIRAL SCRIPT LAB ENGINE
    ======================================================== */
 function initClaudeShortsLab() {
-  const CODECRAFT_API_KEY = "cc_iFhJYhJpjWQGuWfk2J0hSZSVhHvnsnsbyNheqphWJHzu6dS7";
+  const CODECRAFT_API_KEY = ""; // never put an API key in browser code
   const promptInput = document.getElementById("shorts-prompt-input");
   const modelSelect = document.getElementById("shorts-claude-model");
   const btnGenerate = document.getElementById("btn-generate-shorts-script");
@@ -439,6 +439,10 @@ function initClaudeShortsLab() {
     `;
 
     try {
+      if (!CODECRAFT_API_KEY) {
+        renderShortsOutput(generateShortsFallback(prompt, selectedModel));
+        return;
+      }
       const res = await fetch("https://codecraftapi.com/v1/chat/completions", {
         method: "POST",
         headers: {
